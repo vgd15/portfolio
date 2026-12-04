@@ -6,7 +6,7 @@ import Header from './components/header/header.jsx';
 import About from './components/pages/about/about.jsx';
 import Curriculum from './components/pages/curriculum/curriculum.jsx';
 import Footer from './components/footer/footer.jsx';
-import Projects from './components/pages/projects/projects.jsx';
+{/*import Projects from './components/pages/projects/projects-old.jsx';*/}
 import Contact from './components/pages/contact/contact.jsx';
 import Courses from './components/pages/courses/courses.jsx';
 import ProjectsNew from './components/pages/projects/projects-new.jsx';
@@ -23,8 +23,8 @@ function App() {
              <Route path='/' element={<About/>} />
                 <Route path='/about' element={<About/>} />
                 <Route path='/curriculum' element={<Curriculum/>} />
-                <Route path='/projects' element={<Projects/>} />
-                 <Route path='/projects-new' element={<ProjectsNew/>} />
+                {/* <Route path='/projects' element={<Projects/>} />*/}
+                 <Route path='/projects' element={<ProjectsNew/>} />
                 <Route path='/contact' element={<Contact/>} />
                 <Route path='/courses' element={<Courses/>} />
                 <Route path="admin" element={<Admin/>} />
